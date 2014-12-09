@@ -24,9 +24,8 @@ Một số dòng máy phun rửa cao áp các bạn có thể tham khảo :
 - Tốc độ 800v/p máy cho phép hoạt động dưới áp lực từ 40bar - 50bar.
 - Chiều dài dây phun 15m
 - Béc phun điều chỉnh được tia nước
-Chi tiết sản phẩm : [http://spro.vn/may-rua-xe-cao-ap-lap-rap-truyen-dong-day-dai-v3000d.html](http://spro.vn/may-rua-xe-cao-ap-lap-rap-truyen-dong-day-dai-v3000d.html)[máy phun rửa cao áp V3000D]
-
-(http://4.bp.blogspot.com/-hIYYkYA3_t8/VIUWfFZSKhI/AAAAAAAACWs/I4Qf8mTdNoc/s1600/may-phun-rua-cao-ap-V3000D.jpg)
+Chi tiết sản phẩm : **http://spro.vn/may-rua-xe-cao-ap-lap-rap-truyen-dong-day-dai-v3000d.html**
+![máy phun rửa cao áp V3000D](http://4.bp.blogspot.com/-hIYYkYA3_t8/VIUWfFZSKhI/AAAAAAAACWs/I4Qf8mTdNoc/s1600/may-phun-rua-cao-ap-V3000D.jpg)
 Một số máy rửa xe khác, bạn có thể tham khảo thêm như:
 - Máy phun rửa cao áp Projet P22-1508BTF
 - Máy rửa xe cao áp 3.0 kw Projet P30-1510B2
