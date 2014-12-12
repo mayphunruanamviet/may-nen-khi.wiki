@@ -25,6 +25,7 @@ P4000-1513 sử dụng công nghệ đầu bơm BTF của Đài Loan, Kết hợ
 ![May rua xe cao ap Projet P4000-1513](http://1.bp.blogspot.com/-4gC3TYv7FeE/VIkPXKJ8p1I/AAAAAAAACZs/OiOmUJKHZDE/s1600/May-rua-xe-cao-ap-P4000-1513.png)
 Các bạn có thể tham khảo các sản phẩm khác tại đây
 Máy rửa xe 1.6 – 3 kw (220V) :  **http://spro.vn/may-rua-xe-1-6-3kw-220v**
+
 Máy rửa xe 4 – 11 Kw (380V) :  **http://spro.vn/may-rua-xe-4-11kw-380v**
 Thông tin liên hệ
 
@@ -33,8 +34,13 @@ Thông tin liên hệ
 **Công ty TNHH Thương Mại và Công Nghiệp Nam Việt**
 
 Hồ Chí Minh: 143 Bình Lợi (Nơ Trang Long nối dài) P. 13, Q. Bình Thạnh, TP. Hồ Chí Minh
+
 Hotline: 0835534311 / 0835534312
+
 Email: mayphunrua@gmail.com
+
 **Website: www.Spro.vn**
+
 VP Hà Nội: Số 39, Đường Ngọc Hồi, Q. Hoàng Mai, Hà Nội
+
 Hotline: 04 3681 6233
