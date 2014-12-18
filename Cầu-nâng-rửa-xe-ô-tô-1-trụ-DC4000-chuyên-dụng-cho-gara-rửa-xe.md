@@ -31,10 +31,15 @@ Các bạn có thể tham khảo các loại cầu nâng rửa xe khác tại : 
 **Công ty TNHH Thương Mại và Công Nghiệp Nam Việt**
 
 Hồ Chí Minh: 143 Bình Lợi (Nơ Trang Long nối dài) P. 13, Q. Bình Thạnh, TP. Hồ Chí Minh
+
 Hotline: 0835534311 / 0835534312
+
 Email: mayphunrua@gmail.com
+
 **Website: www.mayphunrua.vn**
+
 VP Hà Nội: Số 39, Đường Ngọc Hồi, Q. Hoàng Mai, Hà Nội
+
 Hotline: 04 3681 6233
 
 
