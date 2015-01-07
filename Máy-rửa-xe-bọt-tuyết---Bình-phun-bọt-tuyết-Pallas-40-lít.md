@@ -35,7 +35,7 @@ Hotline: 0835534311 / 0835534312
 
 Email: mayphunrua@gmail.com
 
-Website: www.Mayphunrua.vn
+Website: Mayphunrua.vn
 
 VP Hà Nội: Số 39, Đường Ngọc Hồi, Q. Hoàng Mai, Hà Nội
 
