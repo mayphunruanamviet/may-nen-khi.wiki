@@ -54,7 +54,10 @@ Theo đó, quý khách hàng có thể nhận được 1 máy mài săm lốp ho
 **SPRO.VN - KÊNH MUA SẮM THIẾT BỊ CÔNG NGHIỆP, DÂN DỤNG TRỰC TUYẾN**
  
 Địa chỉ : 143 Bình Lợi (Nơ Trang Long nối dài) P. 13, Q. Bình Thạnh, TP. Hồ Chí Minh
+
 Hotline: 0909 115 704 - 0986 954 423 - Fax: 08 - 35 534 310
+
 Email: mayphunrua@gmail.com
+
 **Website: Spro.vn**
  
