@@ -1,6 +1,6 @@
 **Máy tháo lắp lốp, máy làm lốp, máy ra vào lốp xe ô tô, máy ra vào vỏ, máy tháo vỏ dành cho xe con công nghệ Châu Âu**
 
-Máy tháo lắp lốp (Máy tháo vỏ, máy ra vào vỏ, máy ra vào lốp ) chuyên dùng cho ô tô Bright NK324 tại hoạt động trên hệ thống điện và hơi, được sản xuất theo công nghệ Pháp với thương hiệu nổi tiếng NK
+Máy tháo lắp lốp (Máy tháo vỏ, **[máy ra vào vỏ](http://mayphunrua.vn/may-ra-vao-vo)**, máy ra vào lốp ) chuyên dùng cho ô tô Bright NK324 tại hoạt động trên hệ thống điện và hơi, được sản xuất theo công nghệ Pháp với thương hiệu nổi tiếng NK
 
 Bạn có thể mua thêm thiết bị hỗ trợ PL-330A để đạt hiệu quả tối đa khi sử dụng.
 
@@ -17,7 +17,7 @@ THÔNG SỐ KỸ THUẬT
 Chi tiết sản phẩm : [http://spro.vn/may-thao-vo-o-to-nk-nk324.html](http://spro.vn/may-thao-vo-o-to-nk-nk324.html)
 
 ![Máy tháo lắp lốp xe con, máy làm lốp, thiết bị thay lốp xe hiệu Bright NK324](http://1.bp.blogspot.com/-9dX_Yb1ZWOw/VMb5BYf_dYI/AAAAAAAACzE/RM4hbnT3_bw/s1600/may-thao-vo-xe-con-nk-324.jpg)
-**Tặng 1 phần quà trị giá 300.000 – 500.000 cho khách hàng khi mua bất kỳ 1 máy tháo vỏ nào**
+**Tặng 1 phần quà trị giá 300.000 – 500.000 cho khách hàng khi mua bất kỳ 1 [máy tháo vỏ](http://spro.vn/may-thao-vo) nào**
 
 Theo đó, quý khách hàng có thể nhận được 1 máy mài săm lốp hoặc keo, miếng vá TECH 2 Ways của Mỹ hoặc bất kỳ sản phẩm nào của SPRO có giá trị từ 300.000 đến 500.000 Đ
 ![Máy tháo lắp lốp xe con, máy làm lốp, thiết bị thay lốp xe hiệu Bright NK324](http://2.bp.blogspot.com/--HGEcO1Ff1Y/VMb8TEyuMDI/AAAAAAAACzQ/CojKL_xAzzs/s1600/khuyen-mai-may-thao-vo.jpg)
