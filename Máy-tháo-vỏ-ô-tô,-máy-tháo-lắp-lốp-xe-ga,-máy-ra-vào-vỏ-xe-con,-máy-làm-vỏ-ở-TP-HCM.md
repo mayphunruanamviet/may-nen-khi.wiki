@@ -31,7 +31,7 @@ HPA M824LL là một trong những máy tháo lốp không săm tốt nhất th�
 
 Miễn phí vận chuyển trong nội thành TP HCM và Hà Nội
 
-![http://1.bp.blogspot.com/-414frJJwp98/VNA44duz1mI/AAAAAAAAC7A/VVdO79ym7VY/s1600/May-thao-lap-lop-xe-con-824LL.jpg](Máy tháo vỏ ô tô – máy ra vào lốp của Italy HPA M824LL)
+![Máy tháo vỏ ô tô – máy ra vào lốp của Italy HPA M824LL](http://1.bp.blogspot.com/-414frJJwp98/VNA44duz1mI/AAAAAAAAC7A/VVdO79ym7VY/s1600/May-thao-lap-lop-xe-con-824LL.jpg)
 
 ## 2. Máy tháo vỏ NK318E dùng cho xe tay ga, xe ô tô và xe tải nhỏ < 2,5 tấn
 
@@ -58,7 +58,7 @@ NK318E có tuổi thọ cao hơn các loại máy thông thương trên thị tr
 
 - Bảo hành : 2 năm
 
-![http://3.bp.blogspot.com/-d3ADA8M81m4/VLnNc_8jk4I/AAAAAAAACuo/xVps2o8cJO8/s1600/may-thao-vo-o-to-xe-tay-ga-NK-318E.jpg](Máy tháo vỏ NK318E dùng cho xe tay ga, xe ô tô và xe tải nhỏ)
+![Máy tháo vỏ NK318E dùng cho xe tay ga, xe ô tô và xe tải nhỏ](http://3.bp.blogspot.com/-d3ADA8M81m4/VLnNc_8jk4I/AAAAAAAACuo/xVps2o8cJO8/s1600/may-thao-vo-o-to-xe-tay-ga-NK-318E.jpg)
 
 Hãy chọn Máy tháo vỏ ô tô, máy tháo lắp lốp xe ga,  **[máy ra vào vỏ](http://mayphunrua.vn/may-ra-vao-vo)** xe con, máy làm vỏ xe tải của SPRO để nhận được những sản phẩm tốt nhất, chế độ bảo hành uy tín, chúng tôi vận chuyển miễn phí trong TP. Hồ Chí Minh
 
