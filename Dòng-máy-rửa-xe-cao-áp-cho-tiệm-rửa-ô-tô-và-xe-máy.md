@@ -3,7 +3,7 @@ Bạn có một tiệm rửa ô tô. Nhưng bạn vẫn có thể kết hợp đ
 Với một số dòng máy rửa xe cao áp có áp lực xịt rửa mạnh dành ô tô, nhưng chỉ cần điều chỉnh 1 chút ở tay điều chỉnh áp là bạn có thể rửa cả xe máy nữa mà không sợ làm hại sơn xe, đồng thời tiết kiệm chi phí vốn ban đầu
 Nam Việt xin giới thiệu đến các bạn một số dòng máy rửa xe cao áp có thể sử dụng đồng thời cho cả rửa xe ô tô và xe máy, các bạn tham khảo rồi hãy sắm sửa cho mình 1 sản phẩm xịt rửa phù hợp nhất
 
-**1. Máy rửa xe cao áp Projet P22-1508BTF phù hợp các trạm rửa xe ô tô con và xe máy**
+**1. [Máy rửa xe cao áp](http://spro.vn/may-phun-rua-cao-ap) Projet P22-1508BTF phù hợp các trạm rửa xe ô tô con và xe máy**
 
 P22-1508BTF là dòng máy có độ bền cao, áp suất trên 90 bar, nhiều khách hàng ưa chuộng là giải pháp tốt nhất để thay thế máy rửa xe đầu ngang dây đai và được,
 Thông số kỹ thuật
