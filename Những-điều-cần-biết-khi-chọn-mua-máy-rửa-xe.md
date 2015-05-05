@@ -32,12 +32,17 @@ Máy rửa xe cao áp được cấu tạo bởi đầu bơm piston, chịu đư
 
 Lưu ý
 
-    Khi mua một máy phun áp lực, hãy xem xét các tùy chọn và tính năng sau đây:
-    Kiểm tra tốc độ dòng chảy của nguồn nước. Nước đô thị thường hoạt động tốt, có thể xảy ra vấn đề với nước giếng.
-    Kiểm tra chổi, vòi phun và tham khảo cách làm sạch phù hợp với công việc, bề mặt cần làm sạch.
-    Xem xét các phụ kiện đi kèm của máy phun áp lực và có thể mua thêm nếu cần như  bàn chải xoay, vòi phun, patio…
-    Hãy tìm nhanh những phụ kiện đi kèm giúp ích cho công việc rửa xe. Điều này sẽ cho phép bạn làm sạch xe một cách dễ dàng và nhanh hơn.
-    Xem xét và nên chọn các sản phẩm có xác nhận của Hiệp hội các nhà sản xuất máy phun áp lực như dòng Lavor và Karcher.
++ Khi mua một máy phun áp lực, hãy xem xét các tùy chọn và tính năng sau đây:
+
++ Kiểm tra tốc độ dòng chảy của nguồn nước. Nước đô thị thường hoạt động tốt, có thể xảy ra vấn đề với nước giếng.
+
++ Kiểm tra chổi, vòi phun và tham khảo cách làm sạch phù hợp với công việc, bề mặt cần làm sạch.
+
++ Xem xét các phụ kiện đi kèm của máy phun áp lực và có thể mua thêm nếu cần như  bàn chải xoay, vòi phun, patio…
+
++ Hãy tìm nhanh những phụ kiện đi kèm giúp ích cho công việc rửa xe. Điều này sẽ cho phép bạn làm sạch xe một cách dễ dàng và nhanh hơn.
+
++ Xem xét và nên chọn các sản phẩm có xác nhận của Hiệp hội các nhà sản xuất máy phun áp lực như dòng Lavor và Karcher.
 
 ### 4. An toàn khi sử dụng máy rửa xe
 
