@@ -6,33 +6,33 @@ Titano TM2 là máy súc rửa kim phun xăng điện tử được thiết kế
 
 Xem giá và chi tiết sản phẩm : **http://spro.vn/may-suc-rua-kim-phun-titano-tm2.html**
 
-**## CHỨC NĂNG MÁY SÚC RỬA KIM PHUN XĂNG ĐIỆN TỬ TITANO TM2**
+**CHỨC NĂNG MÁY SÚC RỬA KIM PHUN XĂNG ĐIỆN TỬ TITANO TM2**
 
-+       Rửa kim phun bằng xung điện từ - làm sạch các vết rò rỉ của béc và trong béc
++    Rửa kim phun bằng xung điện từ - làm sạch các vết rò rỉ của béc và trong béc
 
-+       Kiểm tra lưu lượng phun, tốc độ phun và rò rỉ của béc
++    Kiểm tra lưu lượng phun, tốc độ phun và rò rỉ của béc
 
--        Kiểm tra xung điện
+- Kiểm tra xung điện
 
--        Kiểm tra ở chế độ cầm chừng
+- Kiểm tra ở chế độ cầm chừng
 
--        Kiểm tra ở chế độ trung binh
+- Kiểm tra ở chế độ trung binh
 
--        Kiểm tra ở chế độ tốc độ cao
+- Kiểm tra ở chế độ tốc độ cao
 
--        Kiểm tra ở chế độ tăng tốc
+- Kiểm tra ở chế độ tăng tốc
 
--        Thay đổi tốc độ
+- Thay đổi tốc độ
 
--        Kiểm tra béc có bị rò rỉ hay không
+- Kiểm tra béc có bị rò rỉ hay không
 
--        Kiểm tra lưu lượng ở chế độ cầm chừng
+- Kiểm tra lưu lượng ở chế độ cầm chừng
 
--        Kiểm tra lưu lượng ở chế độ trung bình
+- Kiểm tra lưu lượng ở chế độ trung bình
 
--        Kiểm tra lưu lượng ở chế độ cao
+- Kiểm tra lưu lượng ở chế độ cao
 
--        Kiểm tra lưu lượng ở chế độ kiểm tra tự động
+- Kiểm tra lưu lượng ở chế độ kiểm tra tự động
 
 ### **Thông số kỹ thuật máy rửa kim phun Titano TM2**
 
