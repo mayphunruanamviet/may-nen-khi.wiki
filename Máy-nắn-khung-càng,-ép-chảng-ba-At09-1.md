@@ -2,7 +2,7 @@ Máy nắn khung càng xe máy AT hay còn được gọi là máy ép chảng b
 
 Máy nắn khung càng At09-1 sử dụng điện áp 220V, được sản xuất tại Việt Nam với trọng lượng 600 Kg
 
-## Công dụng [Máy nắn khung càng](http://mayphunrua.vn/may-nan-khung-cang-ep-chang-ba)  At09-1
+## Công dụng [máy nắn mâm](http://spro.vn/may-nan-khung-cang-ep-chang-ba) , [Máy nắn khung càng](http://mayphunrua.vn/may-nan-khung-cang-ep-chang-ba)  At09-1
 
 - Nắn vặn càng xe 81,82 và càng các loại xe đời mới
 
