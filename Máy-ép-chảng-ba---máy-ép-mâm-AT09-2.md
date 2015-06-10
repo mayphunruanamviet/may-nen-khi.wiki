@@ -1,6 +1,6 @@
-Máy ép chảng ba AT09-2 sử dụng điện áp 220V, được sản xuất tại Việt Nam với trọng lượng 650 Kg, sản phẩm được cục sở hữu trí tuệ Việt Nam cấp bằng độc quyền.
+[Máy ép chảng ba](http://mayphunrua.vn/may-nan-khung-cang-ep-chang-ba) AT09-2 sử dụng điện áp 220V, được sản xuất tại Việt Nam với trọng lượng 650 Kg, sản phẩm được cục sở hữu trí tuệ Việt Nam cấp bằng độc quyền.
 
-## Công dụng máy máy ép chảng ba ( [máy nắn khung càng](http://spro.vn/may-nan-khung-cang-ep-chang-ba) ) AT09-2
+## Công dụng máy ép chảng ba - ( [máy nắn khung càng](http://spro.vn/may-nan-khung-cang-ep-chang-ba) ) AT09-2
 
 - Nắn gù khung 
 
