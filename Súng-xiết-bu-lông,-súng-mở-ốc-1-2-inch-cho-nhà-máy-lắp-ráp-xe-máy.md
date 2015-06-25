@@ -1,5 +1,5 @@
 Hầu hết các dòng xe máy đều lắp rắp tại Việt Nam, bởi vậy chúng tôi cung cấp các dòng sản phẩm   súng xiết bu lông, súng mở ốc 1/2 inch  cho các nhà máy lắp ráp xe máy, nhắm thuận tiện cho việc lắp ráp các chi tiết máy
-Các dòng sản phẩm  súng xiết bu lông, [súng mở ốc 1/2 inch](http://spro.vn/sung-mo-oc-xe-may) với đầu khẩu gắn tuýp 1/2 Inch, lực xiết Max khoàng 700 Nm và có các chế độ điều chỉnh từ nhỏ tới lớn đảm bảo công việc lắp ráp nhanh hơn và an toàn hơn.
+Các dòng sản phẩm  súng xiết bu lông, **[súng mở ốc 1/2 inch](http://spro.vn/sung-mo-oc-xe-may)** với đầu khẩu gắn tuýp 1/2 Inch, lực xiết Max khoàng 700 Nm và có các chế độ điều chỉnh từ nhỏ tới lớn đảm bảo công việc lắp ráp nhanh hơn và an toàn hơn.
 
 SPRO cung cấp các dòng sản phẩm với các thương hiệu khác nhau cho người sử dụng lựa chọn như : Fire Bird,Kawasaki,Nichiku,Obase,Starex….
 Súng xiết bu lông tại SPRO đều được nhập khẩu từ Nhật Bản, Mỹ, Đài Loan, Trung Quốc…..
@@ -8,7 +8,7 @@ Một số sản phẩm súng xiết bu lông dùng cho nhà máy lắp ráp xe 
 
 ## 1.      Súng xiết bu lông, súng mở ốc ½ inch Starex ST-16
 
-Xem giá và chi tiết sản phẩm :  http://spro.vn/sung-xiet-bu-long-starex-st-16.html
+Xem giá và chi tiết sản phẩm :  **http://spro.vn/sung-xiet-bu-long-starex-st-16.html**
 
 Súng xiết bu lông Starex ST-16  chuyên xiết mở ốc các loại xe máy, xe tay ga, sử dụng trong tiệm sửa chữa xe máy, trong các nhà máy lắp ráp.
 Thông số kỹ thuật
