@@ -2,9 +2,9 @@ Máy tháo vỏ ô tô, tay ga, máy cậy vỏ, máy ép mở vỏ, máy ra và
 
 **Máy tháo vỏ , [máy ra vào vỏ](http://spro.vn/may-thao-vo) xe con và tay ga Bright LC-810E**
 
-LC-810E là dòng máy ra vào vỏ đa năng, có thể mở được lốp xe tay ga và xe ô tô - xe tải nhỏ < 2,5 tấn
+ LC-810E là dòng máy ra vào vỏ đa năng, có thể mở được lốp xe tay ga và xe ô tô - xe tải nhỏ < 2,5 tấn
 
-Máy tháo vỏ được sản xuất theo công nghệ hoàn toàn của Pháp với các tính năng và độ bền vượt trội.
+**[máy ép vỏ xe](http://spro.vn/may-ep-vo-xe-thay-vo-xe-o-to-cuc-nhanh.html)** được sản xuất theo công nghệ hoàn toàn của Pháp với các tính năng và độ bền vượt trội.
 
 Đặc điểm :
 
@@ -45,7 +45,7 @@ Chi tiết sản phẩm : http://bit.ly/1BRdjWW
 ![máy ra vào vỏ, máy tháo vỏ bright](http://4.bp.blogspot.com/-MQTKQn0pB6k/VLxlaTl7iBI/AAAAAAAACu4/M7QhnUfNoUw/s1600/may-ra-vao-vo-lc-810E.jpg)
 
 
-“ Nhận ngay quà tặng trị giá 300.000 – 500.000 khi mua bất kỳ 1 [máy tháo vỏ](http://mayphunrua.vn/may-ra-vao-vo) nào “
+“ Nhận ngay quà tặng trị giá 300.000 – 500.000 khi mua bất kỳ 1 máy tháo vỏ nào “
 
 Theo đó, quý khách hàng có thể nhận được 1 máy mài săm lốp hoặc keo, miếng váTECH 2 Ways của Mỹ hoặc bất kỳ sản phẩm nào của SPRO có giá trị từ 300.000 dến 500.000. Chương trình áp dụng trên toàn quốc
 
