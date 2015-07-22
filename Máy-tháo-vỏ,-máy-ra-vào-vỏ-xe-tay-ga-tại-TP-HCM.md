@@ -9,7 +9,7 @@
 
 Các dòng sản phẩm máy tháo vỏ chuyên dùng cho xe tay ga như NK24M, Bright M806B.... bên cạnh đó có các dòng vửa mở được xe ô tô vừa tay ga là NK318E, LC-810.
 
-## 1. Máy ra vào vỏ, [máy mở vỏ xe tay ga](http://spro.vn/may-mo-vo-xe-tay-ga) Bright M806B 
+## 1. Máy ra vào vỏ, [máy mở vỏ xe tay ga](http://spro.vn/may-thao-vo-xe-tay-ga) Bright M806B 
 
 Máy ra vào vỏ Bright M806B  là thiết bị máy tháo vỏ chuyên dụng cho việc tháo lắp vỏ xe máy, đặc biệt là xe tay ga. Làm việc được hầu hết các loại lốp xe máy từ xe Attila đến các dòng xe SH hoặc mô tô. Lưỡi (móc) ra vỏ chuyên dụng cho xe máy, bộ phận ép lốp vững chắc với cần móc lốp linh hoạt có thể tự định tâm khi kẹp lốp.
 
