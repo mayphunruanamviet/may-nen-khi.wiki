@@ -60,7 +60,7 @@ NK318E có tuổi thọ cao hơn các loại máy thông thương trên thị tr
 
 ![Máy tháo vỏ NK318E dùng cho xe tay ga, xe ô tô và xe tải nhỏ](http://3.bp.blogspot.com/-d3ADA8M81m4/VLnNc_8jk4I/AAAAAAAACuo/xVps2o8cJO8/s1600/may-thao-vo-o-to-xe-tay-ga-NK-318E.jpg)
 
-Hãy chọn Máy tháo vỏ ô tô, máy tháo lắp lốp xe ga,  **[máy ra vào vỏ](http://mayphunrua.vn/may-ra-vao-vo)** xe con, máy làm vỏ xe tải của SPRO để nhận được những sản phẩm tốt nhất, chế độ bảo hành uy tín, chúng tôi vận chuyển miễn phí trong TP. Hồ Chí Minh
+Hãy chọn Máy tháo vỏ ô tô, máy tháo lắp lốp xe ga,  **[máy thay vỏ xe ô tô](http://spro.vn/may-ep-vo-xe-thay-vo-xe-o-to-cuc-nhanh.html)** con, máy làm vỏ xe tải của SPRO để nhận được những sản phẩm tốt nhất, chế độ bảo hành uy tín, chúng tôi vận chuyển miễn phí trong TP. Hồ Chí Minh
 
 Truy cập vào địa chỉ **http://spro.v**n để xem thêm các sản phẩm khác nhé
 
