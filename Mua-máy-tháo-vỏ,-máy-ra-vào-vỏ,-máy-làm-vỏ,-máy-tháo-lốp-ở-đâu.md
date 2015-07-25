@@ -9,7 +9,7 @@ Máy ra vào vỏ tại SPRO được sản xuất theo công châu Âu với c�
  
 **1. [May thao vo](http://spro.vn/may-thao-vo), máy ra vào vỏ Bright**
  
-- Máy tháo vỏ bright sở hữu công nghệ tiên tiến của Pháp với nhiều loại như : máy tháo vỏ xe ga, máy tháo vỏ ô tô, máy tháo vỏ xe tải
+- Máy tháo vỏ bright sở hữu công nghệ tiên tiến của Pháp với nhiều loại như : **[may thao vo xe tay ga](http://spro.vn/may-thao-vo-xe-tay-ga)** , máy tháo vỏ ô tô, máy tháo vỏ xe tải
 Sản phẩm có chi phí đầu tư phù hợp, độ bền cho hoạt động tối đa là từ 7 đến 10 năm.
  
 **Máy ra vào vỏ xe tay ga Bright M806B**
@@ -42,7 +42,7 @@ Với NK324 bạn có thể mua thêm thiết bị hỗ trợ PL-330A để đ�
  
 **3. Máy tháo vỏ ô tô HPA**
  
-- [may ra vao vo](http://mayphunrua.vn/may-nen-khi) hay máy tháo vỏ HPA là sản phẩm của công ty HPA pair có trụ sở đạt tại ITALY. Tuy nhiên, Giá của máy HPA hơi cao tầm từ 45 – trên 75tr.
+- Máy ra vào vỏ hay máy tháo vỏ HPA là sản phẩm của công ty HPA pair có trụ sở đạt tại ITALY. Tuy nhiên, Giá của máy HPA hơi cao tầm từ 45 – trên 75tr.
  
 **4. Máy tháo vỏ Titano**
  
