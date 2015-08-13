@@ -5,7 +5,8 @@ Súng bắn ốc 2 búa loại 1 inch với lực xiết vừa phải, phù hợ
 SPRO là nhà nhập khẩu và cung cấp, lắp đặt trung tâm chăm sóc ô tô, xe máy, thiết bị sửa chữa lốp, dựng mô hình nhà xưởng, thiết bị rửa xe, vệ sinh công nghiệp
 
 Đối với loại súng ½ inch thì quý khách hàng có thể tin tưởng các dòng súng xiết bu lông Nichi Ku, Kawasaki Nhật Bản, súng Ingersoll rand của Mỹ, Firebird Đài Loan…..
-Một số sản phẩm súng mở bu lông, vặn mở ốc khung nhà lắp ráp, sử dụng để dựng mô hình nhà xưởng mà bạn có thể tham khảo
+
+Một số sản phẩm **[Súng mở bu lông](http://spro.vn/sung-xiet-bu-long)**, vặn mở ốc khung nhà lắp ráp, sử dụng để dựng mô hình nhà xưởng mà bạn có thể tham khảo
 
 **1. SÚNG VẶN ỐC INGERSOLL RAND 1/2" - E131 CỦA MỸ**
  
