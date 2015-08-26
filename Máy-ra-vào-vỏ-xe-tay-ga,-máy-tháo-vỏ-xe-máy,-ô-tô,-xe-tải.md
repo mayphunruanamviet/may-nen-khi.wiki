@@ -21,6 +21,7 @@ Máy ra vào vỏ NK24M có thể mở được vỏ xe máy, xe tay ga các lo�
 - Đường kính kẹp 6"-24"
 - Chiều rộng lốp 3"-10"
 - Phụ kiện theo máy gồm: Lơ via, Tay bơm, hộp đựng xà bông
+
 **- Bảo hành : 2 năm**
 
 ![Máy tháo vỏ chuyên dùng cho xe tay ga NK 24M](http://spro.vn/image/data/tin-tuc/may-thao-vo-xe-tay-ga-nk24m.jpg)
@@ -39,6 +40,7 @@ THÔNG SỐ KỸ THUẬT
 - Đường kính lốp lớn nhất 960mm
 - Áp suất làm việc 6-8bar
 - Khối lượng 180kg
+
 **- Phụ kiện theo máy gồm: Lơ via, Tay bơm, hộp đựng xà bông**
 
 ![Máy ra vào vỏ xe ô tô con và xe ga NK 318E](http://spro.vn/image/data/tin-tuc/may-thao-vo-xe-tay-ga-nk318e.jpg)
@@ -54,6 +56,7 @@ THÔNG SỐ KỸ THUẬT
 - Áp suất làm việc (bar): 6-8
 - Công suất mô tơ (KW): 1.1
 - Điện áp (V): 220v/50Hz
+
 **- Bảo hành : 2 năm**
 
 ![Máy tháo vỏ chuyên dùng cho ô tô NK 324M](http://4.bp.blogspot.com/-zo98qTND090/Vdgr9FCLXUI/AAAAAAAAAgM/b9ggwJ3B6DM/s640/May-thao-vo-o-to-NK-324-800x800.jpg)
@@ -75,6 +78,7 @@ THÔNG SỐ KỸ THUẬT
 - Điện áp: 380V / 50Hz
 - Độ ồn: <75 db
 - Phạm vi áp dụng: Xe tải lớn
+
 **- Bảo hành : 12 tháng**
 
 ![Máy tháo vỏ chuyên dùng cho xe tải LC-590](http://media.bizwebmedia.net/Sites/38008/Data/images/BRIGHT/May-thao-lap-lop-xe-tai-LC-590.jpg)
