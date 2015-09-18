@@ -1,6 +1,6 @@
 Mua máy nén khí Puma Đài Loan chính hãng tại SPRO với đủ loại kích thước bình chứa từ nhỏ đến lớn : 11 lít, 25 lít, 60l, 120 lít……..
 
-**Máy nén khí puma Đài Loan của SPRO  có đầy đủ CO, CQ**
+**[Máy nén khí puma Đài Loan](http://spro.vn/may-nen-khi) của SPRO  có đầy đủ CO, CQ**
 
 **Bảo hành 12 tháng**
 
