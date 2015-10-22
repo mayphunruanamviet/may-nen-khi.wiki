@@ -7,7 +7,9 @@ Giao hàng tận nhà – bảo hành tận nơi – miễn phí vận chuyển 
 **1.       [Máy ra vào lốp](http://spro.vn/may-thao-vo) chuyên dùng tháo lắp lốp xe tay ga NK 24M**
 
 NK 24M chuyên dùng mở vỏ xe tay ga. Máy có thể mở vỏ được từ vỏ xe Attila đến dòng mâm cỡ lớn như SH, Mô tô. Ưu điểm của sản phẩm là giúp quá trình mở vỏ được nhanh hơn, tiện lợi và an toàn.
+
 **-        Xuất xứ : Thượng Hải, công nghệ Pháp**
+
 **-        Bảo hành: 2 năm**
 
 ![Máy ra vào lốp chuyên dùng tháo lắp lốp xe tay ga NK 24M](http://1.bp.blogspot.com/-CpxUPVTbjNo/VihVavh7PfI/AAAAAAAAAsU/ddlIzNd9e7s/s1600/may-thao-vo-xe-tay-ga-nk24m.jpg)
