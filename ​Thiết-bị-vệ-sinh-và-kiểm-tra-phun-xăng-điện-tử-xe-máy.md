@@ -8,7 +8,9 @@ Chính vì hoàn toàn tự động nên bộ phận Fi cũng dễ bị hỏng h
 
 **Máy vệ sinh và kiểm tra kim phun xăng điện tử xe máy AI600**
 
-**Máy súc béc hay **[máy vệ sinh kim phun xăng điện tử](http://spro.vn/thiet-bi-ve-sinh-kim-phun-xang-dien-tu.html)** AI600** được nhập khẩu trực tiếp tại Đài Loan, với công nghệ súc rửa bằng sóng siêu âm và kiểm tra béc phun chuyên nghiệp.
+Xem chi tiết sản phẩm tại đây : http://spro.vn/may-ve-sinh-bec-phun-kiem-tra-kim-phun-ai600.html
+
+**Máy súc béc hay **máy vệ sinh kim phun xăng điện tử AI600** được nhập khẩu trực tiếp tại Đài Loan, với công nghệ súc rửa bằng sóng siêu âm và kiểm tra béc phun chuyên nghiệp.
 
 ![​Thiết bị vệ sinh và kiểm tra phun xăng điện tử xe máy](http://spro.vn/image/data/tin-tuc/may-suc-bec-phun-kim-xang-dien-tu-AI600.jpg)
 
