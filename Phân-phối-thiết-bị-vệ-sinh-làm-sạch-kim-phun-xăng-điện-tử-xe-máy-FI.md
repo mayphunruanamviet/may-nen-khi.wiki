@@ -12,9 +12,11 @@ Hiện tại trên thị trường có hai phương pháp bảo dưỡng, làm s
 
 + Máy súc rửa kim phun bằng sóng siêu âm : dùng thiết bị chuyên dùng, tháo kim phun từ xe đưa vào máy. Máy súc béc có hệ thống nén áp suất với dung dịch hoá chất, đồng hồ đo kiểm bằng điện tử để kiểm tra, phát hiện sửa chữa lỗi các thông số của kim phun .
 
+Xem chi tiết sản phẩm tại đây : **http://spro.vn/may-ve-sinh-bec-phun-kiem-tra-kim-phun-ai600.html**
+
 ![Phân phối thiết bị vệ sinh làm sạch kim phun xăng điện tử xe máy FI](http://3.bp.blogspot.com/-mKqryhLANzA/VjLwUEpC0oI/AAAAAAAAAuc/e4rUbwsCH6w/s1600/thiet-bi-ve-sinh-kim-phun-xang-dien-tu.jpg)
 
-**[Máy vệ sinh kim phun](http://spro.vn/thiet-bi-ve-sinh-kim-phun-xang-dien-tu.html) xăng điện tử**
+**Máy vệ sinh kim phun xăng điện tử**
 
 Sau đó kim phun được đưa ra một thùng dùng sóng siêu âm để thông rửa cặn bẩn
 Tùy theo độ bẩn của kim phun, thời gian làm sạch bằng sóng siêu âm từ 5 đến 10 phút và có thể kiểm tra từ 3-4 kim phun cùng lúc. Sau khi làm sạch kim phun bằng sóng siêu âm, đưa sang bình kiểm tra chế độ phun, tốc độ phun và kiểm tra rò rỉ. Bình kiểm tra này có thể kiểm tra 2 kim phun cùng lúc.
