@@ -11,13 +11,17 @@ Konia K2080 có giá tương đối mềm, phù hợp với chi phí đầu tư 
 CHỨC NĂNG CHÍNH
 
 _- Mở vỏ các loại xe tay ga từ Attila đến SH hay Exciter..._
+
 _- Mở các loại xe du lịch từ 16 chỗ trở xuống_
+
 _- Mở các loại xe tải nhỏ, bán tải từ 2t5 trở xuống._
 
 Sản phẩm được
 
 _- Bảo hành 1 năm_
+
 _- Phân phối tận nơi trên toàn quốc_
+
 _- Miễn phí vận chuyển trong tp HCM_
 
 
