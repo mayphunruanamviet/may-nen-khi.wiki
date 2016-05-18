@@ -2,7 +2,7 @@ Tư vấn để mở tiệm rửa xe ô tô, những kiến thức cần biết 
 
 Số lượng xe ô tô đang không ngừng tăng trên thị trường Việt Nam, kèm theo nhu cầu rửa xe, chăm sóc và làm đẹp xe ô tô cũng nhiều lên. Một người  đã bỏ ra hàng trăm , hàng tỷ đồng để sắm chiếc ô tô đắt tiền thì không lẽ nào họ lại tiếc vài chục ngàn để chăm sóc, vệ sinh sạch xế yêu của mình. Đặc biệt trong mùa mưa này, nhu cầu đó lại càng trở nên thiết yếu
 
-Đã có rất nhiều khách hàng gọi điện đến yêu cầu **[http://spro.vn/tu-van-mo-tiem-rua-xe-oto.html](tư vấn mở tiệm rửa xe ô tô chuyên nghiệp)**, từ thiết bị, thi công lắp đặt tới cách thức kinh doanh. Với nhiều năm kinh doanh trong thị trường thiết bị rửa xe, cùng với đội ngũ nhân viên giỏi nhiều đã thi công lắp đặt hàng chục tiệm rửa xe ô tô, SPRO sẽ chia sẻ cho các bạn bài viết tư vấn mở tiệm rửa xe chuyên nghiệp
+Đã có rất nhiều khách hàng gọi điện đến yêu cầu **[tư vấn mở tiệm rửa xe ô tô chuyên nghiệp](http://spro.vn/tu-van-mo-tiem-rua-xe-oto.html)**, từ thiết bị, thi công lắp đặt tới cách thức kinh doanh. Với nhiều năm kinh doanh trong thị trường thiết bị rửa xe, cùng với đội ngũ nhân viên giỏi nhiều đã thi công lắp đặt hàng chục tiệm rửa xe ô tô, SPRO sẽ chia sẻ cho các bạn bài viết tư vấn mở tiệm rửa xe chuyên nghiệp
 
 Tùy theo mức đầu tư tài chính mà bạn có để lựa chọn những thiết bị tốt hay vừa dùng, nhưng 1 tiệm rửa ô tô thì bắt buộc phải có những thiết bị sau
 
@@ -22,7 +22,7 @@ Hiện nay, dòng máy xịt rửa xe cao áp khá nhiều, bạn có thể tham
 
 ![Tư vấn mở tiệm rửa xe ô tô chuyên nghiệp](https://4.bp.blogspot.com/-yKPn6oI6JBI/VzKWymNqbPI/AAAAAAAABNY/J8cKri9rMKsaXgqKC3tvo-HVVoUuNa5PQCLcB/s1600/may-phun-rua-cao-ap-xit-rua-tau-bien-PROJET-P55-1518B3.jpg)
 
-[máy xịt rửa xe giá rẻ](http://spro.vn/may-phun-rua-cao-ap)
+**[máy xịt rửa xe giá rẻ](http://spro.vn/may-phun-rua-cao-ap)**
 
 
 **3. Máy rửa xe bọt tuyết**
