@@ -12,7 +12,7 @@ Hiện nay có 3 loại bàn nâng đáng để các bác thợ đầu tư là
 
 **Mr Biển  (0909 115 704 ) - Mr Phú ( 0986 954 423 ) - Mỹ ( 0965 5 70 643)**
 
-SPRO.VN cung cấp **[bàn nâng sửa xe](http://spro.vn/ban-nang-xe-may)** các loại trên khắp toàn quốc
+SPRO.VN cung cấp **[bàn nâng sửa xe](http://spro.vn/thiet-bi-nang-ha-xe-may)** các loại trên khắp toàn quốc
 
 - Xuất xứ : Việt Nam theo công nghệ theo tiêu chuẩn của Titano Đài Loan.
 - Bảo hành: 6 Tháng
