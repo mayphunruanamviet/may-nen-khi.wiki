@@ -4,7 +4,7 @@ Bàn nâng sửa xe, nâng xe máy là loại thiết bị hoạt động với 
 
 Trên thị trường hiện nay có rất nhiều loại bàn nâng với đầy đủ mức giá, tuy nhiên, độ bền, an toàn và tiết kiệm thì chưa phải cái nào cũng có được.
 
-SPRO.VN chuyên cung cấp các loại **[bàn nâng sửa chữa xe máy](http://spro.vn/ban-nang-xe-may)** với 3 loại cơ bản sau
+SPRO.VN chuyên cung cấp các loại **[bàn nâng sửa chữa xe máy](http://spro.vn/thiet-bi-nang-ha-xe-may)** với 3 loại cơ bản sau
 
 - Bàn nâng cơ : bàn nâng đạp chân
 - Bàn nâng cơ điện : bàn nâng có thể vừa đạp chân và vừa dùng điện, có chống thép chống trượt tại vị trí chống xe
