@@ -2,13 +2,14 @@ Máy nén khí nào có thể dùng để rửa xe, dùng máy nén khí nào ch
 
 Trên thị trường hiện nay có rất nhiều loại máy nén khí nhưng dùng máy nén khí nào có thể cung cấp đủ hơi, phù hợp với tiệm rửa xe Honda, xe du lịch ?
 ​
+
 **[Máy bơm hơi](http://spro.vn/may-nen-khi)** đó phải tạo ra đủ lưu lượng và áp lực khí nén dùng để bơm bánh xe, xì khô, hút nhớt, dùng cho ben nâng xe máy và cầu nâng một trụ ( nếu là tiệm rửa xe ô tô chuyên nghiệp). Bởi vậy, cần lựa chọn đúng loại máy có công suất và thể tích bình chứa phù hợp, tránh gặp phải mua máy quá nhỏ thì không đủ hơi, mà lớn quá thì lại lãng phí
 
 **Lưu ý lựa chọn máy nén khí 1 pha hoặc 3 pha**
 
--     Đối với 1 tiệm rửa xe máy chuyên nghiệp hoặc tiệm rửa xe ô tô bình thường không có cầu nâng thì việc lựa chọn khá đơn giản, chỉ cần máy có công suất 2- 3 HP, áp lực từ 8 – 12 bar, bình chứa 70 – 160 lít là đủ
+- Đối với 1 tiệm rửa xe máy chuyên nghiệp hoặc tiệm rửa xe ô tô bình thường không có cầu nâng thì việc lựa chọn khá đơn giản, chỉ cần máy có công suất 2- 3 HP, áp lực từ 8 – 12 bar, bình chứa 70 – 160 lít là đủ
 
--     Đối với 1 tiệm rửa xe ô tô dùng cầu nâng 1 trụ thì máy nén khí cần đáp ứng đủ hơi để có thể nâng lên hạ xuống liên tục mà không bị gián đoạn với những xe có trọng tải nhẹ hoặc trọng tải 3 – 4 tấn. Bởi vây, yêu cầu máy nén khí công suất 3 HP trở lên, áp lực ra 12 bar , bình chứa luôn có lưu lượng khí lớn hơn bình nhớt 150 lít của cầu nâng 1 trụ, tốt nhất là loại 200 lít trở lên
+- Đối với 1 tiệm rửa xe ô tô dùng cầu nâng 1 trụ thì máy nén khí cần đáp ứng đủ hơi để có thể nâng lên hạ xuống liên tục mà không bị gián đoạn với những xe có trọng tải nhẹ hoặc trọng tải 3 – 4 tấn. Bởi vây, yêu cầu máy nén khí công suất 3 HP trở lên, áp lực ra 12 bar , bình chứa luôn có lưu lượng khí lớn hơn bình nhớt 150 lít của cầu nâng 1 trụ, tốt nhất là loại 200 lít trở lên
 
 Việc lựa chọn máy nén khí dùng để rửa xe nên chọn nhà cung cấp uy tín, lâu năm trong nghề, đặc biệt là đơn vị cung cấp các thiết bị của ngành rửa xe, đơn vị cung cấp và lắp đặt cầu nâng  để các thiết bị được đồng nhất.  Họ sẽ biết được loại nào phù hợp và tư vấn chính xác hơn cho bạn để đáp ứng đươc yêu cầu công việc
 
