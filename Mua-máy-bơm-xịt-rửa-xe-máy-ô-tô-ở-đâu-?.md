@@ -69,7 +69,7 @@ Click để xem giá và chi tiết sản phẩm tại : **http://spro.vn/may-ph
 
 ![Mua máy bơm xịt rửa xe máy ô tô ở đâu](https://3.bp.blogspot.com/-yaFs8Oymh50/V2o0O1N5B_I/AAAAAAAADRQ/b8LuV4Oo3iUrjEpf6Y4UaPEEyPUtlD1LwCLcB/s1600/may-xit-rua-xe-cao-ap-P22-1508btf.jpg)
 
-### 3. Máy xịt rửa xe áp lực cao PROJET P3000-15
+### 3. [Máy xịt rửa xe áp lực cao](http://spro.vn/may-xit-rua-ap-luc-cao) PROJET P3000-15
 
 PROJET P3000-15 là máy xịt rửa cực mạnh với áp lực lên đến 100 bar, là sản phẩm chuyên dụng để xịt rửa các loại xe ,máy, ô tô, xe tải, xịt rửa bụi bẩn công trình, xịt rửa xe rác...
 
