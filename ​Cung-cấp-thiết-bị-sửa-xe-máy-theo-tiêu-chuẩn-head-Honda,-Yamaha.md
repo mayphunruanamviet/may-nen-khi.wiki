@@ -4,7 +4,7 @@ Bảo dưỡng và sửa chữa xe máy có thể được coi là ngành có đ
 
 Vậy các thiết bị cần có cho 1 tiệm chữa xe máy theo tiêu chuẩn head, giả head Honda, Yamaha, Suzuki, SYM…gồm những gì ?
 
-**1.   Máy tháo vỏ**
+**1. Máy tháo vỏ**
 
 Nếu bác thợ dùng tay hì hục cậy vỏ chiếc xe tay ga đắt tiền mới mua thì cảm giác của bạn thế nào ?  Với chiếc máy tháo vỏ, bạn có thể cậy mở vỏ xe, kể cả vỏ không ruột một cách nhanh chóng, tiết kiệm thời gian, công sức mà lại rất chuyên nghiệp, uy tín, đảm bảo không hư hại mâm xe
 Hiện nay, có khá nhiều lựa chọn cho loại thiết bị này
@@ -15,7 +15,7 @@ Hiện nay, có khá nhiều lựa chọn cho loại thiết bị này
 ![​Cung cấp thiết bị sửa xe máy theo tiêu chuẩn head Honda, Yamaha](https://1.bp.blogspot.com/-UVs2_bNIuOY/V3tXGV28jMI/AAAAAAAADVI/bNwKympHuTUciVYKAuDuDJ5IZ9RfIf-7QCLcB/s1600/cong-ty-ban-may-thao-vo-xe-tay-ga.jpg)
 
 
-2.  [Máy bơm hơi](http://spro.vn/may-nen-khi)
+2. [Máy bơm hơi](http://spro.vn/may-nen-khi)
 
 Đây là thiết bị không thể thiếu đối với bất kỳ tiệm sửa xe nào. Máy bơm hơi cung cấp khí nén cho các dung cụ khác như máy tháo vỏ, súng xiết bu lông, bơm bánh xe, thổi gió…
 Thông thường, các head Honda không có nhu cầu quá  lớn về hơi nên chỉ cần máy có bình chứa khoảng 100 – 160 lít, công suất 2 – 3 HP chứa được 8 – 12 kg hơi là đủ
