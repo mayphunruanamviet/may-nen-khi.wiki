@@ -1,6 +1,6 @@
 Bàn nâng xe máy hay Bàn nâng sửa xe là loại thiết bị hoạt động với một chân bơm, giúp nâng xe máy hoặc xe tay ga lên một cách dễ dàng, không mất công sức, đồng thời cũng giúp qúa trình thao tác để sửa chữa, thay thế lắp ráp phụ tùng xe dễ dàng hơn
 
-**[Bàn nâng xe máy](http://spro.vn/thiet-bi-nang-ha-xe-may)** là thiết bị tối thiếu cho một gara, tiệm sửa xe máy chuyên nghiệp.
+**[Bàn nâng xe máy](http://spro.vn/ban-nang-xe-may)** là thiết bị tối thiếu cho một gara, tiệm sửa xe máy chuyên nghiệp.
 
 Với kinh nghiệm nhiều năm trong cung cấp các thiết bị sửa xe nói chung, cũng như thiết bị nâng hạ hay bàn nâng xe máy nói riêng, SPRO.VN sẽ phân tích cho khách hàng những vấn đề cần thiết khi chọn mua bàn nâng sửa chữa xe máy cho cửa tiệm của mình để khách hàng tiện lựa chọn sao cho phù hợp với nhu cầu thực tiễn, giúp tiết kiệm chi phí và khai thác hiệu quả hơn.
 
