@@ -51,7 +51,7 @@ Bàn nâng âm nền dùng cho xe máy T250A
 
 Nguồn tham khảo :  **http://spro.vn/kinh-nghiem-chon-mua-ban-nang-xe-may.html**
 
-Mọi chi tiết, xin quý khách **[mua bàn nâng xe máy](http://spro.vn/thiet-bi-nang-ha-xe-may)**, vui lòng liên hệ:
+Mọi chi tiết, xin quý khách **[mua bàn nâng xe máy](http://spro.vn/ban-nang-xe-may)**, vui lòng liên hệ:
 
 **Mr Biển  (0909 115 704 ) - Mr Phú ( 0986 954 423 )  - Mr Mỹ ( 0965 570 643 )**
  
