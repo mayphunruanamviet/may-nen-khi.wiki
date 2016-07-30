@@ -20,7 +20,7 @@ Sử dụng bàn nâng để nâng hạ xe nhanh chóng, giúp bác thợ làm v
 
 Sử dụng bàn nâng sửa chữa sẽ giúp người sửa chữa không phải cú ngưới, an toàn khi sửa chữa, mang lại hiệu quả cao chuyên nghiệp trong công việc.
 
-Có 3 loại **[ban nang xe may](http://spro.vn/thiet-bi-nang-ha-xe-may)** gồm :
+Có 3 loại **[ban nang xe may](http://spro.vn/ban-nang-xe-may)** gồm :
 - Bàn nâng cơ : bàn nâng đạp chân
 - Bàn nâng cơ điện : bàn nâng có thể vừa đạp chân và vừa dùng điện, có chống thép chống trượt tại vị trí chống xe
 - Bàn nâng âm, bàn nâng chuyên dụng cho mô tô
