@@ -30,7 +30,7 @@ Click để xem giá và chi tiết sản phẩm : **http://spro.vn/ban-nang-die
 
 Xem video hướng dẫn sử dụng: **https://www.youtube.com/watch?v=yIit-2jd3AQ**
 
-![https://3.bp.blogspot.com/-GD17zc24yTA/V6lX_Xci2vI/AAAAAAAADeU/utbt7N1auDI0D_vyYnIn32Dr-elZBBm7gCLcB/s1600/ban-nang-co-dap-chan-t250.jpg](Bàn nâng xe máy bằng mô tơ điện sức nâng 250 kg)
+![Bàn nâng xe máy bằng mô tơ điện sức nâng 250 kg](https://3.bp.blogspot.com/-GD17zc24yTA/V6lX_Xci2vI/AAAAAAAADeU/utbt7N1auDI0D_vyYnIn32Dr-elZBBm7gCLcB/s1600/ban-nang-co-dap-chan-t250.jpg)
 
 ### 2.    Bàn nâng xe máy âm nền sử dụng mô tơ điện T250A
 
@@ -52,12 +52,12 @@ THÔNG SỐ KỸ THUẬT
 
 Click để xem giá và chi tiết sản phẩm : **http://spro.vn/ban-nang-xe-may-am-nen-t250a.html**
 
-![https://1.bp.blogspot.com/-EYuJEQX3L24/V6lW_E1npEI/AAAAAAAADeM/EyMq7o7Vh3I6c0CeHJBRfJl3xahp0Ew1QCEw/s1600/ban-nang-xe-may-am-nen.jpg](Bàn nâng xe máy âm nền sử dụng mô tơ điện T250A)
+![Bàn nâng xe máy âm nền sử dụng mô tơ điện T250A](https://1.bp.blogspot.com/-EYuJEQX3L24/V6lW_E1npEI/AAAAAAAADeM/EyMq7o7Vh3I6c0CeHJBRfJl3xahp0Ew1QCEw/s1600/ban-nang-xe-may-am-nen.jpg)
 
 Ngoài ra, còn có bàn nâng cơ, chỉ có chức năng đạp chân, kết cấu bền bỉ, ổn định, giá rẻ, phù hợp với chi phí đầu tư thấp
 bàn nâng cơ đạp chân sửa xe máy t250
 
-![https://4.bp.blogspot.com/-SKoKXQgWCP0/V6lW2t4h9rI/AAAAAAAADeI/goTy6VPebr88CunqWPw5sKBjwIRSiyRnwCLcB/s1600/ban-nang-sua-chua-xe-may.jpg](bàn nâng cơ đạp chân sửa xe máy t250)
+![bàn nâng cơ đạp chân sửa xe máy t250](https://4.bp.blogspot.com/-SKoKXQgWCP0/V6lW2t4h9rI/AAAAAAAADeI/goTy6VPebr88CunqWPw5sKBjwIRSiyRnwCLcB/s1600/ban-nang-sua-chua-xe-may.jpg)
 
 Hoặc nếu bạn cần bất kỳ thiết bị nâng hạ nào như kích nâng, kích cá sấu, giá đỡ,,, hay thiết bị sửa chữa ô tô xe máy, chẳng hạn như máy tháo vỏ, máy nén khí, súng xiết bu lông, máy súc béc, máy chuẩn đoán lỗi……. hãy liên hệ với chúng tôi, SPRO.VN sẵn sàng hỗ trợ bạn
 
