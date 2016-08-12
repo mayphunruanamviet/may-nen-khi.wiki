@@ -10,7 +10,7 @@ Là nhà cung cấp lâu năm trong thị trường các thiết bị sửa xe, 
 
 Trên thị trường hiện nay có rất nhiều loại bàn nâng với đầy đủ mức giá, tuy nhiên, độ bền, an toàn và tiết kiệm thì chưa phải cái nào cũng có được. Bởi vậy, khách hàng cần sáng suốt lựa chọn đúng nhà cung cấp uy tín
 
-Quý khách có thể tham khảo 1 số sản phẩm **[bàn nâng sửa xe máy](http://spro.vn/thiet-bi-nang-ha-xe-may)** thông dụng dưới đây
+Quý khách có thể tham khảo 1 số sản phẩm **[bàn nâng sửa xe máy](http://spro.vn/ban-nang-xe-may)** thông dụng dưới đây
 
 _- Xuất xứ : Việt Nam theo công nghệ theo tiêu chuẩn của Titano Đài Loan._
 _- Bảo hành: 6 Tháng_
