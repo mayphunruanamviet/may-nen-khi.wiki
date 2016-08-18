@@ -1,6 +1,6 @@
 Thiết bị kiểm tra và đọc lỗi hệ thống trên xe máy phun xăng điện tử FI phiên bản 2016 MST-100P, thiết kế cầm tay nhỏ gọn, giao diện tiếng việt
 
-Thiết bị chuẩn đoán lỗi xe máy MST-100P được sản xuất bởi tập đoàn Shenzhen Zeus Technology. Là tập đoàn chuyên nghiên cứu và sản xuất các sản phẩm công nghệ cao phục vụ ngành sửa chữa xe ô tô, xe gắn máy và được SPRO trực tiếp nhập khẩu và bán lẻ tại Việt Nam.
+**[Thiết bị chuẩn đoán lỗi xe máy](http://spro.vn/may-chuan-doan-loi-xe-may)** MST-100P được sản xuất bởi tập đoàn Shenzhen Zeus Technology. Là tập đoàn chuyên nghiên cứu và sản xuất các sản phẩm công nghệ cao phục vụ ngành sửa chữa xe ô tô, xe gắn máy và được SPRO trực tiếp nhập khẩu và bán lẻ tại Việt Nam.
 
 MST-100P phiên bản 2016 được thiết kế dưới dạng cầm tay, nhỏ gọn, dễ sử dụng và thân thiện với giao diện Tiếng Việt, giá cả không quá cao, chất lượng tốt, phù hợp với các tiệm sửa chữa xe máy, head honda
 Thiết bị sử dụng ngôn ngữ tiếng Việt, hỗ trợ hầu hết các xe gắn máy phun xăng điện tử tại VN và được nâng cấp phần mềm miễn phí tất cả các biên bản tiếp theo.
