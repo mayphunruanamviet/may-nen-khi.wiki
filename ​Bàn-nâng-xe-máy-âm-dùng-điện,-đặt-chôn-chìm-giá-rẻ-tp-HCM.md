@@ -23,7 +23,7 @@ Click xem giá và chi tiết sản phẩm : http://spro.vn/ban-nang-xe-may-am-n
 
 ![​Bàn nâng xe máy âm dùng điện, đặt chôn chìm giá rẻ tp HCM](https://2.bp.blogspot.com/-4Ruf7nASyKY/V8OjDyEf9VI/AAAAAAAADjQ/FxVdektQE9I_-R6RqBWR5BB1gqye_IfdgCLcB/s1600/ban-nang-sua-chua-xe-am-nen.jpg)
 
-Ngoài ra, SPRO.VN còn cung cấp 2 loại bàn nâng sửa xe khác là bàn nâng cơ đạp chân và bàn nâng cơ – điện
+Ngoài ra, SPRO.VN còn cung cấp 2 loại **[bàn nâng sửa xe](http://spro.vn/ban-nang-xe-may)** khác là bàn nâng cơ đạp chân và bàn nâng cơ – điện
  ​
 ![Bàn nâng xe máy cơ - điện -âm nền giá rẻ tp HCM](https://2.bp.blogspot.com/-662dimYT20c/V8Ol4L_S_LI/AAAAAAAADjg/TjJO9EPATVENybtv3k884eZjM9ZTu4PlwCLcB/s1600/ban-nang-xe-may.png)
 
