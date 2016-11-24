@@ -63,25 +63,27 @@ Máy súc béc, máy súc rửa vệ sinh kim phun xăng điện tử
 
 **6.    Máy chuẩn đoán lỗi xe máy**
 
-Thiết bị giúp đọc và xóa lỗi các dòng xe phun xăng điện tử. Mua máy đọc lỗi xe máy với Giá dao động từ 6 – 14 triệu, có 2 loại
+Thiết bị giúp đọc và xóa lỗi các dòng xe phun xăng điện tử. **[Mua máy đọc lỗi xe máy](http://spro.vn/may-chuan-doan-loi-xe-may)** với Giá dao động từ 6 – 14 triệu, có 2 loại
 
 + MST-100P : đơn giản, dễ sử dụng, giá rẻ
 + MOTOSCAN MT0001 : hỗ trợ nhiều chức năng hơn, giá cao hơn
 
 ![Giá máy chuẩn đoán, đọc lỗi và sửa lỗi xe máy phun xăng điện tử](https://4.bp.blogspot.com/-hbExuMRRQ7c/WAcyYC7boEI/AAAAAAAAD6A/QGkel7odgoEhlxbHfCs90VUGilreInwrwCLcB/s1600/may-chuan-doan-loi-xe-may.jpg)
+
 Máy chuẩn đoán, đọc lỗi và sửa lỗi xe máy phun xăng điện tử
 
 **7.    Tủ đựng đồ nghề**
 
 Nếu tiệm nhỏ thì dùng xe đẩy dụng cụ 3 ngăn, giá rẻ
 Nếu tiệm lớn, chuyên nghiệp hơn thì có tủ đồ nghề, xe kéo 5 ngăn, loại có khóa, giá cao hơn 1 chút
-Giá tủ đồ nghề dao động từ 3- 10 triệu
+
+[Giá tủ đồ nghề](http://spro.vn/tu-do-nghe) dao động từ 3- 10 triệu
 
  ![Giá tủ đựng đồ nghề, dụng cụ sửa xe máy](https://2.bp.blogspot.com/-Cgf_TVL40Kc/WAGaVc93qTI/AAAAAAAAD3E/6iSmFhJmRCAaAcw4Z2gjM6Egyvgi6MP4ACLcB/s1600/tu-do-nghe-va-dung-cu.jpg)
 
 Tủ đựng đồ nghề, dụng cụ sửa xe máy
 
-Ngoài ra, còn rất nhiều thiết bị khác nữa, mà không phải bác thợ nào cũng dám đầu tư, bởi chi phí quá cao như máy ép chảng ba , máy vệ sinh buồng đốt, máy rửa chi tiết…..
+Ngoài ra, còn rất nhiều thiết bị khác nữa, mà không phải bác thợ nào cũng dám đầu tư, bởi chi phí quá cao như [máy ép chảng ba](http://spro.vn/may-nan-khung-cang-ep-chang-ba) , máy vệ sinh buồng đốt, máy rửa chi tiết…..
 
 Cộng thêm những thiết bị tối thiểu cần thiết nhất định phải có như cờ lê, mỏ lết, keo, miếng vá.....thì chi phí đầu tư ban đầu dao động từ 20 – 50 triệu cho những thiết bị tầm trung, khoảng 50 – 80 triệu cho những thiết bị cao cấp
 
