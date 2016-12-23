@@ -71,7 +71,7 @@ Tủ đựng dụng cụ 7 ngăn di động
 
 SPRO.VN – địa chỉ cung cấp đầy đủ trọn bộ thiết bị sửa xe máy, ô tô cho 1 tiệm sửa xe chuyên nghiệp, các head và giả head Honda , Yamaha, Piagio…..như máy tháo vỏ, máy nén khí, bàn nâng xe máy, súng xiết bu lông, máy súc béc……
 
-![Thiết bị sửa chữa xe máy, dụng cụ sửa xe](https://3.bp.blogspot.com/-cDfWvRZBQys/WC1yY3i_RGI/AAAAAAAAEF0/W897LVnFCBMYg1qI5oVwK2IeSDLLhntnQCLcB/s1600/tu-do-nghe-7-ngan-toptul-GCAJ305N.jpg)
+![Thiết bị sửa chữa xe máy, dụng cụ sửa xe](https://4.bp.blogspot.com/-li3w56sWsfk/WC1x4D5QvlI/AAAAAAAAEFs/2abfAL36-24YR7tP6Qw7j8bRWTbTOmSMgCLcB/s1600/mua-thiet-bi-sua-xe-may-chuyen-nghiep-spro.jpg)
 
  Thiết bị sửa chữa xe máy, dụng cụ sửa xe
 
