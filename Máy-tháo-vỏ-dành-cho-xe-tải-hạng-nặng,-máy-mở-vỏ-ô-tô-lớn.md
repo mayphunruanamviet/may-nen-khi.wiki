@@ -2,7 +2,7 @@ Máy tháo vỏ chuyên dùng cho việc tháo mở và ra vào vỏ xe tải h�
 
 -->    Sử dụng ra ép mở, ra vào vỏ trong các gara làm vỏ ô tô chuyên nghiệp
 
-**Hiện tại, SPRO.VN đang cung cấp 2 thương hiệu máy tháo vỏ xe tải là Bright và HPA**
+**Hiện tại, SPRO.VN đang cung cấp 2 thương hiệu [máy tháo vỏ xe tải](http://spro.vn/may-thao-vo-xe-tai) là Bright và HPA**
 
 - Máy tháo vỏ xe tải Bright với công nghệ tiên tiến của Pháp với 2 sản phẩm tiêu biểu là : Bright LC-588S và Bright LC-590
 --> Chấu kẹp nhanh, tự định tâm, Bơm thủy lực chất lượng cao, Mô tơ chính hai tốc độ
