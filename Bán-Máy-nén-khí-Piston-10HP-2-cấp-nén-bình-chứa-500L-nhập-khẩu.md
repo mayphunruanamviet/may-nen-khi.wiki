@@ -26,7 +26,7 @@ Xem giá và chi tiết sản phẩm tại : **[http://spro.vn/may-nen-khi-pisto
 
 Video về sản phẩm : **[https://www.youtube.com/watch?v=nWHyU_AiWZI](https://www.youtube.com/watch?v=nWHyU_AiWZI)**
 
-![Bán Máy nén khí Piston 10HP 2 cấp nén bình chứa 500L nhập khẩu](https://www.youtube.com/watch?v=nWHyU_AiWZI)
+![Máy nén khí 2 cấp nén 10HP Jaguar HET90H500 bình chứa 500L](https://1.bp.blogspot.com/-zdkBEUwxfts/WGTbFoQD8QI/AAAAAAAAEUU/2GHIwKWF9mQtm1cXtP4QRrSb79lJI6RUQCLcB/s1600/may-nen-khi-piston-jaguar-10hp-500lit.jpg)
 
 Máy nén khí 2 cấp nén 10HP Jaguar HET90H500 bình chứa 500L
 
