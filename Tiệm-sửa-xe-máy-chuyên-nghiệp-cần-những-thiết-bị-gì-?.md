@@ -44,12 +44,12 @@ Click xem sản phẩm: Spro.vn/ban-nang-xe-may
 
 Bàn nâng xe máy cơ - điện dành cho tiệm sửa xe máy
 
-4. Súng xiết bu lông
+### 4. Súng xiết bu lông
 
 Nên dùng các loại súng có chất lượng như IR của Mỹ, Firebird của Đài Loan, NK hàng đạt tiêu chuẩn xuất khẩu châu Âu.
 Dùng cho xe máy và tay ga thì chỉ cần khẩu ½ inch là được. Nếu chuyên làm các loại xe lớn như SH, Mô tô thì nên mua khẩu ¾ inch , rất mạnh
 
-5.    Máy súc rửa béc phun
+### 5.    Máy súc rửa béc phun
 
 Máy súc béc sử dụng công nghệ sóng siêu âm để phục hồi và sửa chữa những kim phun bị lỗi, đồng thời vệ sinh kim phun
 Có 2 loại Máy súc béc phun xăng điện tử : Titano T2C liên doanh Đài Loan - Trung Quốc và AI600 100% Đài Loan.
@@ -59,7 +59,7 @@ Khách có thể mua thêm thùng chứa đồ kèm theo
 
 Máy súc rửa béc phun T2C và AI600 dành cho tiệm sửa xe máy
 
-6.    Máy chuẩn đoán lỗi xe máy
+### 6.    Máy chuẩn đoán lỗi xe máy
 
 Thiết bị giúp đọc và xóa lỗi tất cả các dòng xe phun xăng điện tử.
 + MST-100P : đơn giản, dễ sử dụng, giá rẻ
@@ -69,7 +69,7 @@ Click xem sản phẩm tại: Spro.vn/may-chuan-doan-loi-xe-may
 ![Máy chuẩn đoán lỗi xe máy MST-100P và Motoscan dành cho tiệm sửa xe máy](https://4.bp.blogspot.com/-heR-FscCJg4/WNDtwUGBe5I/AAAAAAAAExE/kiMBJJ25x38HKrhjLgGuRTiVpjmJfOEdwCLcB/s1600/may-chuan-doan-loi-xe-may-cho-tiem-sua-xe.jpg)
 Máy chuẩn đoán lỗi xe máy MST-100P và Motoscan dành cho tiệm sửa xe máy
 
- 7.    Tủ đựng đồ nghề
+###  7.    Tủ đựng đồ nghề
 
 Nếu tiệm nhỏ thì dùng xe đẩy dụng cụ 3 ngăn, giá rẻ
 Nếu tiệm lớn, chuyên nghiệp hơn thì có tủ đồ nghề, xe kéo 5 -7 ngăn, loại có khóa, giá cao hơn 1 chút
@@ -79,7 +79,7 @@ Click xem [giá tủ đựng đồ nghề](http://spro.vn/tu-do-nghe) :  Spro.vn
 ![Tủ đựng dụng cụ đồ nghề cho tiệm sửa xe máy](https://3.bp.blogspot.com/-qQM6AdJjlyI/WNDt7fqavII/AAAAAAAAExI/fp-TGBlVpOkJWbmhzraw_zG7Puet7WBRgCLcB/s1600/tu-dung-do-nghe-sua-xe-3-5-7-ngan.jpg)
 Tủ đựng dụng cụ đồ nghề cho tiệm sửa xe máy
 
-8.    Máy nắn khung càng
+### 8.    Máy nắn khung càng
 
 - Nắn vênh vành, nắn vai, định vị chảng ba, nắn khung sườn, nắn ty giảm sóc…..Đã có máy nắn khung càng AT10 ( phiên bản 2017 ) cải tiến từ AT09
 
