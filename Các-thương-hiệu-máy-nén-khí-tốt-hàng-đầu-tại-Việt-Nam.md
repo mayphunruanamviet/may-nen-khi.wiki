@@ -73,11 +73,17 @@ Tư vấn viên bán hàng:
 
 TP. HỒ CHÍ MINH
 Địa chỉ: 143 Bình Lợi (Nơ Trang Long nối dài) P. 13, Q. Bình Thạnh, TP. Hồ Chí Minh
+
 Điện thoại: 08 3553 4298 - Fax: 08 - 35 534 310
+
 Email: hotrospro@gmail.com - Website: http://spro.vn
+
 Hỗ trợ kỹ thuật: https://www.facebook.com/groups/hoidapspro/
 
 HÀ NỘI
+
 Địa chỉ: Số 39 Đường Ngọc Hồi, Quận Hoàng Mai, Hà Nội (Gần bến xe nước ngầm)
+
 Hotline: 0976 666 906 (Mr. Hưng) - 0964 063 553 (Mr. Đạo)
+
 Email: hung.namvietpro@gmail.com
