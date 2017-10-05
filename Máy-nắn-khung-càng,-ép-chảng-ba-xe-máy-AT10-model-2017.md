@@ -34,7 +34,7 @@ Ty ben của máy AT10 được thiết kế với hệ thống bơm và van ti�
 
 SPRO.VN đảm bảo chất lượng hàng thật, giá thật. Những sản phẩm nhái trên thị trường ty ben chỉ đi về cùng tốc độ và độ chính xác không cao như sản phẩm của SPRO.
 
-### THÔNG SỐ KỸ THUẬT MÁY NẮN MÂM XE MÁY AT10
+### THÔNG SỐ KỸ THUẬT [MÁY NẮN MÂM XE MÁY](http://spro.vn/may-nan-khung-cang-ep-chang-ba) AT10
 
 - Mã sản phẩm: AT10
 - Xuất xứ: Việt Nam  
