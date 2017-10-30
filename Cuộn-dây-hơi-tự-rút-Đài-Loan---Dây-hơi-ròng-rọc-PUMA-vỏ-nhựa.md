@@ -13,8 +13,11 @@ Chất liệu, linh kiện cao cấp, đúng với tiêu chí “giá cực rẻ
 ### a) Cuộn dây hơi ròng rọc vỏ nhựa 6m PUMA PM10-6MA
 
 Với các ưu điểm dưới đây chắc chắn PUMA PM10-6MA sẽ là bạn đồng hành lí tưởng cho cho bạn:
+
 •      Vỏ ngoài bằng nhựa cứng và chắc chắn, dễ dàng cho việc cầm nắm
+
 •      Dây nhựa cao cấp dài 6m, đường kính 6.5x10 mm, bền đẹp, khả năng chịu nhiệt cao, chịu lực cao
+
 -------------------------
 Thông số kỹ thuật
 -  Nhà sản xuất: PUMA
@@ -48,7 +51,9 @@ Xem chi tiết tại: [http://spro.vn/day-hoi-rong-roc-vo-nhua-puma-pm10-9ma.htm
 
 
 Chỉ với 200 nghìn đồng nữa bạn có thể sở hữu ngay một so với PUMA PM10-9MA là bạn đã có ngay PUMA PM12-10SA với chiều dài lên đến 10m mà không lo mình sẽ bị thiếu dây trong quá trình sử dụng. Các công dụng cũng như công nghệ hoàn toàn tương đương với các sản phẩm trên.
+
 -------------------------
+
 Thông số kỹ thuật:
 - Mã sản phẩm: PM12-10SA
 - Xuất xứ: Đài loan
