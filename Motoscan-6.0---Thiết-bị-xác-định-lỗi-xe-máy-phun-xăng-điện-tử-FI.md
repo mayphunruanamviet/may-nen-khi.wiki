@@ -20,7 +20,7 @@ MOTOSCAN 6.0 kế thừa toàn bộ chức năng của MOTOSCAN 5.8 và được
 
 Xem chi tiết sản phẩm: http://spro.vn/may-doc-loi-xe-may-phun-xang-dien-tu-motoscan-6-0.html
 
-![Motoscan 6.0 - Thiết bị xác định lỗi xe máy phun xăng điện tử PGM FI](http://spro.vn/image/catalog/tin-tuc/M%C3%A1y%20chu%E1%BA%A9n%20%C4%91o%C3%A1n%20l%E1%BB%97i/motoscan-6-0-thiet-bi-xac-dinh-loi-xe-may-phun-xang-dien-tu-pgm-fi.jpg)
+![Motoscan 6.0 - Thiết bị xác định lỗi xe máy phun xăng điện tử PGM FI](https://1.bp.blogspot.com/-ybayhRfxX54/WhPWl-tyCYI/AAAAAAAAH0Q/PSdaSiAaOxoYv01aMdLlsFSjr2dp3b0mwCLcBGAs/s1600/motoscan-6-0-thiet-bi-xac-dinh-loi-xe-may-phun-xang-dien-tu-pgm-fi.jpg)
 
 Motoscan 6.0 - Thiết bị xác định lỗi xe máy phun xăng điện tử FI
 
@@ -44,11 +44,11 @@ Motoscan 6.0 - Thiết bị xác định lỗi xe máy phun xăng điện tử F
 - 01 Tài liệu hướng dẫn sử dụng
 - 01 Túi vải đựng thiết bị
 
-![Motoscan 6.0 - Thiết bị xác định lỗi xe máy phun xăng điện tử PGM FI và motobox](http://spro.vn/image/catalog/tin-tuc/M%C3%A1y%20chu%E1%BA%A9n%20%C4%91o%C3%A1n%20l%E1%BB%97i/motoscan-6-0-thiet-bi-xac-dinh-loi-xe-may-phun-xang-dien-tu-pgm-fi-va-motobox.jpg)
+![Motoscan 6.0 - Thiết bị xác định lỗi xe máy phun xăng điện tử PGM FI và motobox]https://2.bp.blogspot.com/-tM9ea51GQic/WhPWtXjYkdI/AAAAAAAAH0U/q9bqWozfWL0NOaXT1kuNzVilePp4n3Q7wCLcBGAs/s1600/motoscan-6-0-thiet-bi-xac-dinh-loi-xe-may-phun-xang-dien-tu-pgm-fi-va-motobox.jpg)
 
 Thiết bị xác định lỗi xe máy phun xăng điện tử FI Motoscan 6.0 - phụ kiện Motobox
 
-![Giao diện phần mềm MOTODATA - Tra cứu sơ đồ nguyên lý](http://spro.vn/image/catalog/tin-tuc/M%C3%A1y%20chu%E1%BA%A9n%20%C4%91o%C3%A1n%20l%E1%BB%97i/Giao-dien-phan-mem-motodata-tra-cuu-so-do-nguyen-ly..jpg)
+![Giao diện phần mềm MOTODATA - Tra cứu sơ đồ nguyên lý](https://3.bp.blogspot.com/-OQMbbMgbC8U/WhPWyQbHOKI/AAAAAAAAH0Y/wr-_71vi-kQR8Mq1fLjPpafxAX57lmUlgCLcBGAs/s1600/Giao-dien-phan-mem-motodata-tra-cuu-so-do-nguyen-ly..jpg)
 
 Giao diện phần mềm MOTODATA - Tra cứu sơ đồ nguyên lý
 
@@ -58,7 +58,7 @@ Những khách hàng đã mua máy chẩn đoán lỗi xe máy Motoscan 5.8 mu�
 
 SPRO.VN xin giới thiệu 1 thiết bị khác với chức năng tương tự, sử dụng để đọc và sửa lỗi xe máy phun xăng điện tử là MST-100P
 
-![MST-100P, Thiết bị xác định lỗi xe máy phun xăng điện tử PGM FI](http://spro.vn/image/catalog/tin-tuc/M%C3%A1y%20chu%E1%BA%A9n%20%C4%91o%C3%A1n%20l%E1%BB%97i/thiet-bi-xac-dinh-loi-xe-may-phun-xang-dien-tu-pgm-fi-mst-100p.jpg)
+![MST-100P, Thiết bị xác định lỗi xe máy phun xăng điện tử PGM FI](https://2.bp.blogspot.com/-jdaEZpbPRqo/WhPW3em_GFI/AAAAAAAAH0c/HQpAs78jye8E6fSdjPClLZMFqR4oa8Q8wCLcBGAs/s1600/thiet-bi-xac-dinh-loi-xe-may-phun-xang-dien-tu-pgm-fi-mst-100p.jpg)
 
 Máy MST-100P - Thiết bị xác định lỗi xe máy phun xăng điện tử PGM FI
 
