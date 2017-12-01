@@ -44,7 +44,7 @@ Motoscan 6.0 - Thiết bị xác định lỗi xe máy phun xăng điện tử F
 - 01 Tài liệu hướng dẫn sử dụng
 - 01 Túi vải đựng thiết bị
 
-![Motoscan 6.0 - Thiết bị xác định lỗi xe máy phun xăng điện tử PGM FI và motobox]https://2.bp.blogspot.com/-tM9ea51GQic/WhPWtXjYkdI/AAAAAAAAH0U/q9bqWozfWL0NOaXT1kuNzVilePp4n3Q7wCLcBGAs/s1600/motoscan-6-0-thiet-bi-xac-dinh-loi-xe-may-phun-xang-dien-tu-pgm-fi-va-motobox.jpg)
+![Motoscan 6.0 - Thiết bị xác định lỗi xe máy phun xăng điện tử PGM FI và motobox](https://2.bp.blogspot.com/-tM9ea51GQic/WhPWtXjYkdI/AAAAAAAAH0U/q9bqWozfWL0NOaXT1kuNzVilePp4n3Q7wCLcBGAs/s1600/motoscan-6-0-thiet-bi-xac-dinh-loi-xe-may-phun-xang-dien-tu-pgm-fi-va-motobox.jpg)
 
 Thiết bị xác định lỗi xe máy phun xăng điện tử FI Motoscan 6.0 - phụ kiện Motobox
 
