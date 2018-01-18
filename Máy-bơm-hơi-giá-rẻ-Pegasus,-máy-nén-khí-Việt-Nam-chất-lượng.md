@@ -19,7 +19,7 @@ Ngoài ra, tùy vào mục đích sử dụng mà khách có thể lựa chọn
 
 Tìm kiếm máy nén khí pegasus tại: Spro.vn/may-nen-khi
 
-![Máy bơm hơi giá rẻ Pegasus, máy nén khí Việt Nam chất lượng](1)
+![Máy bơm hơi giá rẻ Pegasus, máy nén khí Việt Nam chất lượng](https://1.bp.blogspot.com/-zVAYdEXLLBk/WlwjDQBB7ZI/AAAAAAAAIEU/sVT5SBPKeRQKoEvUz3v6ouqvor3YHVwjQCLcBGAs/s1600/may-bom-hoi-gia-re-pegasus-may-nen-khi-viet-nam-chat-luong.jpg)
 
 ### Đặc điểm nổi bật của các dòng máy nén khí Pegasus:
 
@@ -55,7 +55,7 @@ Tìm kiếm máy nén khí pegasus tại: Spro.vn/may-nen-khi
 
 Xem chi tiết tại: Spro.vn/may-nen-khi-piston-pegasus-tm-v-0-17-8-70l.html
 
-![Máy bơm hơi giá rẻ Pegasus, máy nén khí Việt Nam chất lượng, 2hp dung tích 70L](1)
+![Máy bơm hơi giá rẻ Pegasus, máy nén khí Việt Nam chất lượng, 2hp dung tích 70L](https://3.bp.blogspot.com/-w0vLsYh8TwM/Wlwg3uOyWxI/AAAAAAAAIDs/ztw9U2bp6nQM5VsqKsLeR2uW6tDDSIHjACLcBGAs/s1600/may-bom-hoi-gia-re-pegasus-may-nen-khi-viet-nam-chat-luong-2hp-dung-tich-70l.jpg)
 
 Máy bơm hơi 2HP PEGASUS TM-V-0.17/8-70L - Dung tích 70L
 
@@ -75,7 +75,7 @@ Máy bơm hơi 2HP PEGASUS TM-V-0.17/8-70L - Dung tích 70L
 
 Xem chi tiết tại:  http://spro.vn/may-bom-hoi-pegasus-3hp-tm-v-0-25-12-5-180l-dung-tich-180l.html
 
-![Máy bơm hơi giá rẻ Pegasus 3hp dung tích 180L, máy nén khí Việt Nam chất lượng](1)
+![Máy bơm hơi giá rẻ Pegasus 3hp dung tích 180L, máy nén khí Việt Nam chất lượng](https://2.bp.blogspot.com/-riTM2cnDiGE/Wlwg9K8coMI/AAAAAAAAIDw/81PtPoEUfiQ1PXQuQPTzawGsoxjyuM3EQCLcBGAs/s1600/may-bom-hoi-gia-re-pegasus-may-nen-khi-viet-nam-chat-luong-3hp-dung-tich-180L.jpg)
 
 Máy nén khí Pegasus 3hp TM-V-0.25/12.5-180L - Dung tích 180L
 
@@ -95,7 +95,7 @@ Máy nén khí Pegasus 3hp TM-V-0.25/12.5-180L - Dung tích 180L
 
 Xem chi tiết tại: [https://goo.gl/uysiJk](https://goo.gl/uysiJk)
 
-![Máy bơm hơi giá rẻ Pegasus không dầu 3hp dung tích 120L, máy nén khí Việt Nam chất lượng](1)
+![Máy bơm hơi giá rẻ Pegasus không dầu 3hp dung tích 120L, máy nén khí Việt Nam chất lượng](https://2.bp.blogspot.com/-8pK37ODMzkA/WlwhzqpbH0I/AAAAAAAAIEA/3Kf947zmstsJTY-txPb0whp4jLYXwxRvgCLcBGAs/s1600/may-bom-hoi-gia-re-pegasus-khong-dau-3hp-dung-tich-120L-may-nen-khi-viet-nam-chat-luong.jpg)
 
 Máy nén khí không dầu 3 HP Pegasus TM-OF750x3-120L - dung tích 120L
 
@@ -117,7 +117,7 @@ Máy nén khí không dầu 3 HP Pegasus TM-OF750x3-120L - dung tích 120L
 
 Xem chi tiết tại:  **[http://spro.vn/may-bom-hoi-10hp-pegasus-tm-v-1-05-12-5-500l-dung-tich-500l.html](http://spro.vn/may-bom-hoi-10hp-pegasus-tm-v-1-05-12-5-500l-dung-tich-500l.html)**
 
-![Máy bơm hơi giá rẻ Pegasus 10HP dung tích 500L, máy nén khí Việt Nam chất lượng](1)
+![Máy bơm hơi giá rẻ Pegasus 10HP dung tích 500L, máy nén khí Việt Nam chất lượng](https://1.bp.blogspot.com/-VUeEu1GL62U/Wlwh-YwbbgI/AAAAAAAAIEE/9yTkJpBq-vEekDh9ECODTLyoY-yx10TowCLcBGAs/s1600/may-bom-hoi-gia-re-pegasus-10hp-dung-tich-500L-may-nen-khi-viet-nam-chat-luong.jpg)
 
 Máy nén khí 10HP Pegasus TM-V-1.05/12.5-500L dung tích 500L
 
