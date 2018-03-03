@@ -92,7 +92,7 @@ Tủ đựng đồ nghề 5 ngăn kéo
 
 Website:  Spro.vn/tu-keo-dung-do-nghe-dung-cu-6-ngan-tk6n-tv.html
 
-![https://2.bp.blogspot.com/--jaOq2ZZnqY/WiYChwTzC6I/AAAAAAAAH3A/4KGTTZUi_IwzzGWO3MOvp08irjoVsVRrACLcBGAs/s1600/tu-dung-do-nghe-xe-may-6-ngan-tu-dung-cu-thiet-bi-sua-xe.jpg](Tủ đựng đồ nghề xe máy 6 ngăn, tủ đựng dụng cụ, thiết bị sửa xe)
+![Tủ đựng đồ nghề xe máy 6 ngăn, tủ đựng dụng cụ, thiết bị sửa xe](https://2.bp.blogspot.com/--jaOq2ZZnqY/WiYChwTzC6I/AAAAAAAAH3A/4KGTTZUi_IwzzGWO3MOvp08irjoVsVRrACLcBGAs/s1600/tu-dung-do-nghe-xe-may-6-ngan-tu-dung-cu-thiet-bi-sua-xe.jpg)
 
 ### 5. Tủ đồ nghề 7 ngăn kéo
 
