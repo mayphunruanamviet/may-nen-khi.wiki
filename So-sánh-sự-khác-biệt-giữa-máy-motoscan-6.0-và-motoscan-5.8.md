@@ -40,13 +40,13 @@ Tìm kiếm và xem giá các loại máy đọc lỗi xe máy:  Spro.vn/may-chu
 
 • Kế thừa và nâng cấp từ tất cả các máy hiện tại đang sử dụng
 
-![1 bộ Máy đọc lỗi xe máy motoscan 6.0 và motobox](1)
+![1 bộ Máy đọc lỗi xe máy motoscan 6.0 và motobox](https://1.bp.blogspot.com/-B8_Wz0OJrYY/Wp5GPA9pcVI/AAAAAAAAIMw/EgvJk2tlO8wiOl3meiNWqutgbis6vAVfwCLcBGAs/s1600/ban-thiet-bi-doc-va-sua-loi-xe-may-phun-xang-dien-tu-motoscan-6-va-motobox.jpg)
 
 1 bộ Máy đọc lỗi xe máy motoscan 6.0 và motobox
 
 ### 2. SƠ ĐỒ KHỐI CHỨC NĂNG MÁY MOTOSCAN 6.0
 
-![Sơ đồ khối chức năng máy đọc lỗi xe máy Motoscan 6.0](1)
+![Sơ đồ khối chức năng máy đọc lỗi xe máy Motoscan 6.0](https://1.bp.blogspot.com/-iaMNcPtR7No/Wp5HgwroBEI/AAAAAAAAIM8/lbp60ZuFiigLONnh2nnKJExxvGEZd-8UwCLcBGAs/s1600/so-do-chuc-nang-ban-thiet-bi-doc-va-sua-loi-xe-may-phun-xang-dien-tu-motoscan-6.jpg)
 
 ### 3. NÂNG CẤP CÁC MÁY LÊN MOTOSCAN 6 LÀ LÀM NHỮNG GÌ ?
 
@@ -54,33 +54,33 @@ Nâng cấp phần cứng, thêm các bo mạch điện tử và CHIP, bộ nh�
 
 ### 4. SỰ KHÁC BIỆT VỀ CHỨC NĂNG GIỮA MOTOSCAN 6.0 VÀ MOTOSCAN 5.8P
 
-![sự khác biệt về chức năng giữa máy motoscan 6 và motoscan 5.8](1)
+![sự khác biệt về chức năng giữa máy motoscan 6 và motoscan 5.8](https://4.bp.blogspot.com/-u_aM5mqHB8U/Wp5HlnN9EtI/AAAAAAAAINA/KkqLhQ4U81gbwzpYd_a7nEgCTtrv-nqKwCLcBGAs/s1600/su-khac-biet-ve-chuc-nang-giua-may-motoscan-6-va-motoscan-5.8.jpg)
 
 ### 5. KHÁC BIỆT VỀ HÌNH THỨC GIỮA MOTOSCAN 6.0 VÀ MOTOSCAN 5.8
 
-![sự khác biệt về hình thức giữa máy motoscan 6 và motoscan 5.8](1)
+![sự khác biệt về hình thức giữa máy motoscan 6 và motoscan 5.8](https://2.bp.blogspot.com/-P1Iz50bY-HY/Wp5HqIa683I/AAAAAAAAINE/CA8AP0y4rnw4Y9_7vWjkr5jzW37flosSgCLcBGAs/s1600/su-khac-biet-ve-hinh-thuc-giua-may-motoscan-6-va-motoscan-5.jpg)
 
 ### 6. NHỮNG NÂNG CẤP PHẦN CỨNG GIỮA MOTOSCAN 6.0 VÀ MOTOSCAN 5.8
 
-![NHỮNG NÂNG CẤP PHẦN CỨNG GIỮA MOTOSCAN 6.0 VÀ MOTOSCAN 5.8](1)
+![NHỮNG NÂNG CẤP PHẦN CỨNG GIỮA MOTOSCAN 6.0 VÀ MOTOSCAN 5.8](https://4.bp.blogspot.com/-zJiSVyk3alA/Wp5HuUSRSfI/AAAAAAAAINI/sfyyq162Aw8wS5k_Q5ez3qWH12ZDovzugCLcBGAs/s1600/nhung-nang-cap-phan-cung-giua-motoscan-6-va-motoscan-5.jpg)
 
 Những khách hàng đã mua máy chẩn đoán lỗi xe máy Motoscan 5.8 muốn nâng cấp lên thành phiên bản Motoscan 6.0 có thể liên hệ tới SPRO.VN để được nâng cấp
 
 Nguồn tham khảo:  **[http://spro.vn/so-sanh-su-khac-biet-giua-may-motoscan-6-0-va-motoscan-5-8](http://spro.vn/so-sanh-su-khac-biet-giua-may-motoscan-6-0-va-motoscan-5-8)**
 
-HOTLINE TP HỒ CHÍ MINH
+**HOTLINE TP HỒ CHÍ MINH**
 
--   Mr Phú ( 0986 954 423 )
+**-   Mr Phú ( 0986 954 423 )**
 
--   Mr Biển ( 0965 570 643 )
+**-   Mr Biển ( 0965 570 643 )**
 
--   Ms Hường ( 0909 115 704 )
+**-   Ms Hường ( 0909 115 704 )**
 
-HOTLINE HÀ NỘI
+**HOTLINE HÀ NỘI**
 
--    0964 063 553 (Mr. Đạo)
+**-    0964 063 553 (Mr. Đạo)**
 
--    0975.382.253 (Ms. Bình)
+**-    0975.382.253 (Ms. Bình)**
 
 **SPRO.VN - Kênh cung cấp thiết bị công nghiệp và dân dụng trực tuyến**
 
